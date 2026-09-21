@@ -1,0 +1,17 @@
+!.env.example
+# synced ignore
+*.log
+*.pem
+*私钥*
+.DS_Store
+.env
+.env.*
+.env.*.local
+.env.local
+.next/
+.turbo/
+LOCAL_SECRETS*
+build/
+coverage/
+dist/
+node_modules/

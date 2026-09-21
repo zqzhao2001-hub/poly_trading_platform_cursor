@@ -1,0 +1,27 @@
+{
+  "name": "polymarket-hub",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "dev:web": "turbo run dev --filter=@polyhub/web",
+    "dev:api": "turbo run dev --filter=@polyhub/api",
+    "dev:news": "turbo run dev --filter=@polyhub/news-service",
+    "dev:copy-trade": "turbo run dev --filter=@polyhub/copy-trade-service",
+    "dev:ws": "turbo run dev --filter=@polyhub/ws-service"
+  },
+  "devDependencies": {
+    "turbo": "^2.4.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}

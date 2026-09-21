@@ -1,0 +1,10 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  reactStrictMode: true,
+  transpilePackages: ['@polyhub/types', '@polyhub/config'],
+  images: {
+    unoptimized: true,
+  },
+};
+
+module.exports = nextConfig;
